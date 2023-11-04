@@ -1,9 +1,5 @@
 # Functions
-```pawn
-bool: IsPlayerUsingSampMobile(playerid);
-```
+[IsPlayerUsingSampMobile](https://github.com/adib-yg/SAMP-Mobile-Checker/wiki/IsPlayerUsingSampMobile)
 
 # Callbacks
-```pawn
-forward OnPlayerConnectViaSampMobile(playerid);
-```
+[OnPlayerConnectViaSampMobile](https://github.com/adib-yg/SAMP-Mobile-Checker/wiki/OnPlayerConnectViaSampMobile)
