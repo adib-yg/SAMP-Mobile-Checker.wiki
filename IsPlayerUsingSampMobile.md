@@ -11,7 +11,7 @@ bool: IsPlayerUsingSampMobile(playerid)
 | ----------- | ----------- |
 | playerid | The id of the player |
 
-## Returns
+## Return
 `true` if player using sa-mp mobile, otherwise `false`
 
 ## Usage
